@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="SA Tweaks: Windows gaming optimizer and FPS booster" width="100%">
+  <img src="assets/social-preview.png" alt="SA Tweaks: Windows gaming optimizer and FPS booster" width="100%">
 </p>
 
 <h1 align="center">SA Tweaks: Windows Gaming Optimizer &amp; FPS Booster</h1>
