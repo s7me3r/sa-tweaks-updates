@@ -47,7 +47,7 @@
 
 1. **Download** the installer with the button above and run it.
 2. Open SA Tweaks and run it as **Administrator**.
-3. Get a licence from the SA Tweaks Discord (open a ticket in the buy channel) or by email at **s7me3r@gmail.com**.
+3. Get a licence from the SA Tweaks Discord (open a ticket in the buy channel) or by email at **support@satweaks.com**.
 4. Enter your key and click **Activate**.
 
 One licence works on one PC. Updates are free.
