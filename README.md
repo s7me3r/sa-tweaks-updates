@@ -42,6 +42,9 @@
   <img src="assets/tune.png" alt="SA Tweaks Tune page with gaming tweaks grouped by category" width="49%">
   <img src="assets/booster.png" alt="SA Tweaks Game Booster page that boosts your game automatically" width="49%">
 </p>
+<p align="center">
+  <img src="assets/network.png" alt="SA Tweaks Network Tools page with DNS, IPv6 and network card settings that can be restored" width="49%">
+</p>
 
 ## Download and activate
 
