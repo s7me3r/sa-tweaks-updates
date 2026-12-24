@@ -4,10 +4,17 @@
    hold = keeps spawning. Respects prefers-reduced-motion and pauses when the tab is hidden. */
 (function () {
   'use strict';
+  // Options (script tag attributes): data-z = canvas z-index (default 0, behind content),
+  // data-ground="off" hides the snowy corners, data-ground-size = max mound height in px.
+  var cfg = document.currentScript || {getAttribute: function () { return null; }};
+  var Z = cfg.getAttribute('data-z') || '0';
+  var GROUND = cfg.getAttribute('data-ground') !== 'off';
+  var GSIZE = +cfg.getAttribute('data-ground-size') || 90;
+  var FA = +Z > 0 ? .65 : 1;   // softer flakes when drawn in front of content
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var c = document.createElement('canvas');
   c.setAttribute('aria-hidden', 'true');
-  c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none';
+  c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;z-index:' + Z + ';pointer-events:none';
   document.body.insertBefore(c, document.body.firstChild);
   var x = c.getContext('2d');
   var W = 0, H = 0, dpr = 1, flakes = [], N = 0, hills = null;
@@ -28,7 +35,7 @@
     // snowy ground in both bottom corners, drawn once to an offscreen canvas
     var o = document.createElement('canvas'); o.width = W * dpr; o.height = H * dpr;
     var g = o.getContext('2d'); g.scale(dpr, dpr);
-    var hw = Math.min(W * .22, 320), hh = Math.min(H * .1, 90);
+    var hw = Math.min(W * .22, 320), hh = Math.min(H * .1, GSIZE);
     function mound(left) {
       g.save(); if (!left) { g.translate(W, 0); g.scale(-1, 1); }
       var gr = g.createLinearGradient(0, H - hh, 0, H);
@@ -41,7 +48,7 @@
       }
       g.lineTo(hw, H); g.closePath(); g.fill(); g.restore();
     }
-    mound(true); mound(false);
+    if (GROUND) { mound(true); mound(false); }
     hills = o;
   }
   function resize() {
@@ -91,7 +98,7 @@
     x.fillStyle = '#fff';
     for (var i = 0; i < flakes.length; i++) {
       var f = flakes[i];
-      x.globalAlpha = f.a;
+      x.globalAlpha = f.a * FA;
       x.beginPath(); x.arc(f.x, f.y, f.r, 0, 6.283); x.fill();
     }
     x.globalAlpha = 1;
