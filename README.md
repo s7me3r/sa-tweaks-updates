@@ -26,34 +26,33 @@
 |---|---|
 | ⚡ **One-click optimize** | Every safe tweak for your hardware, applied in seconds, with a Windows restore point first |
 | 🎮 **Game Booster** | Detects when your game starts, boosts it, and puts everything back when you quit. A clear activity log shows each step and why |
-| 🎛️ **140+ tweaks** | Gaming, Graphics, Input, Power, Audio, System, Network, Privacy, Apps and Services, plus Expert options, each labelled with its impact and risk |
-| 🌍 **Network optimizer** | Ping, jitter and packet-loss checks per game region, bufferbloat test and network fixes for lower latency |
+| 🎛️ **Tweaks you can read** | Gaming, Graphics, Input, Power, Audio, System, Network, Privacy, Apps and Services, plus Expert options, each labelled with its impact and risk |
+| 🌍 **Network optimizer** | Ping, jitter and packet-loss checks per game region and network checks for lower latency |
 | 🧹 **Debloat and cleaner** | Removes pre-installed apps, startup clutter and gigabytes of junk and shader caches |
 | 🔧 **Hardware and BIOS check** | Spots RAM running below its rated speed, the wrong refresh rate, Resizable BAR off and more, with exact BIOS steps for ASUS, MSI, Gigabyte and ASRock |
 | ↩️ **Undo anything** | Every change is recorded and can be reverted, even after updates |
-| 🔄 **Free automatic updates** | New versions install themselves |
+| 🟩 **NVIDIA driver profile** | On NVIDIA PCs, Optimize also sets your driver profile (power, latency, V-Sync and more). Undo puts your old values back |
+| 🕹️ **Game Presets** | Lists games installed through Steam, Epic, Riot, EA, Ubisoft, GOG or Xbox. Presets are written only for Fortnite and Minecraft Java |
+| 🔄 **Updates included** | New versions install themselves while your plan is active |
 
-## Screenshots
+## What's new in 4.0.17
 
-<p align="center">
-  <img src="assets/home.png" alt="SA Tweaks home screen with PC score and recommended tweaks" width="100%">
-</p>
-<p align="center">
-  <img src="assets/tune.png" alt="SA Tweaks Tune page with gaming tweaks grouped by category" width="49%">
-  <img src="assets/booster.png" alt="SA Tweaks Game Booster page that boosts your game automatically" width="49%">
-</p>
-<p align="center">
-  <img src="assets/network.png" alt="SA Tweaks Network Tools page with DNS, IPv6 and network card settings that can be restored" width="49%">
-</p>
+- New black and violet look.
+- A safer **Best Performance**: it no longer changes network adapters or DNS, and keeps Windows Search available. Undo still works.
+- **Game Presets** lists every game you have installed, on any drive.
+- **Custom Resolution** offers each resolution at the highest refresh rate your screen has, and goes back by itself after 15 seconds unless you press Keep.
+- A short checklist after Best Performance with things only you can set.
+- Proof capture comes with its own PresentMon and works while a game is open.
+- The old background service is gone. Updating removes it and keeps your tweaks and Undo list.
 
 ## Download and activate
 
 1. **Download** the installer with the button above and run it.
 2. Open SA Tweaks and run it as **Administrator**.
-3. Get a licence from the SA Tweaks Discord (open a ticket in the buy channel) or by email at **support@satweaks.com**.
+3. Choose a plan (Monthly, Quarterly, Yearly or Lifetime) at **[satweaks.com](https://satweaks.com)**. Your key is shown in your account and sent to your inbox.
 4. Enter your key and click **Activate**.
 
-One licence works on one PC. Updates are free.
+One licence works on one PC. Updates are included while your plan is active. Help: [Discord](https://discord.gg/pSCgVDyK7y) or **support@satweaks.com**.
 
 ## FAQ
 
