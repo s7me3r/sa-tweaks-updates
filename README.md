@@ -35,6 +35,19 @@
 | 🕹️ **Game Presets** | Lists games installed through Steam, Epic, Riot, EA, Ubisoft, GOG or Xbox. Presets are written only for Fortnite and Minecraft Java |
 | 🔄 **Updates included** | New versions install themselves while your plan is active |
 
+## Screenshots
+
+<p align="center">
+  <img src="assets/app-overview.png" alt="SA Tweaks Overview with live telemetry and favourite tools" width="100%">
+</p>
+<p align="center">
+  <img src="assets/app-optimize.png" alt="SA Tweaks Optimize page with Minimal, Smoother and Best Performance levels" width="49%">
+  <img src="assets/app-boost.png" alt="SA Tweaks Boost page that frees up your PC while a game runs" width="49%">
+</p>
+<p align="center">
+  <img src="assets/app-gpu.png" alt="SA Tweaks GPU Overclock page with Smart test" width="49%">
+</p>
+
 ## What's new in 4.0.17
 
 - New black and violet look.
